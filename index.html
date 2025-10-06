@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Me</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+</head>
+<body>
+  <div class="hero-header">
+    <div class="wrapper">
+      <header>
+        <div class="logo">
+          <i class="fa-solid fa-a"></i>
+          <div class="logo-text">REHAN HIDAYAT</div>
+        </div>
+        <nav>
+          <div class="togglebtn">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <ul class="navlinks">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+      <div class="container">
+        <div class="hero-pic">
+          <img src="pp_rehanhda.jpg" alt="Profile Pic">
+        </div>
+        <div class="hero-text">
+          <h5>Hi I'm <span class="input">Frontend Develover</span></h5>
+          <h1>Rehan Hidayat</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quidem corporis tempora rerum? Repellendus recusandae aspernatur distinctio architecto porro incidunt, soluta necessitatibus quos nesciunt temporibus?</p>
+          <div class="btn-group">
+            <a href="#" class="btn active">Download CV/a>
+            <a href="https://api.whatsapp.com/send/?phone=%2B6285351457215&text&type=phone_number&app_absent=0" target="_blank" class="btn">Contact</a>
+          </div>
+
+          <div class="social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/hanxx.hurt/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@lirayt18" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://github.com/hanxxx696" target="_blank"><i class="fa-brands fa-github"></i></a>
+          </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js"></script>
+  <script>
+    var togglebtn = document.querySelector('.togglebtn');
+    var navlinks = document.querySelector('.navlinks');
+    var links = document.querySelectorAll('.navlinks li');
+
+    togglebtn.addEventListener('click', function() {
+      this.classList.toggle('active');
+      navlinks.classList.toggle('active');
+    });
+
+    var typed = new Typed('.input', {
+      strings: ['Frontend Developer', 'Backend Developer', 'Fullstack Developer'],
+      typeSpeed: 100,
+      backSpeed: 100,
+      loop: true
+    });
+  </script>
+  <script>
+    navlinks.addEventListener('click', function() {
+      togglebtn.classList.remove('active');
+      navlinks.classList.remove('active');
+      
+    });
+  </script>
+</body>
+</html>
